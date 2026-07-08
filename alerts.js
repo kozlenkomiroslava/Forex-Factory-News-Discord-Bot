@@ -32,7 +32,7 @@ function checkAlerts(events) {
         const id = event.event + event.time;
 
 
-       /* if (
+        if (
             diff > 14 &&
             diff <= 15 &&
             !sentAlerts.includes(id)
@@ -41,12 +41,7 @@ function checkAlerts(events) {
             alerts.push(event);
             sentAlerts.push(id);
 
-        } */
-
-        if (!sentAlerts.includes(id)) {
-            alerts.push(event);
-            sentAlerts.push(id);
-        }
+        } 
 
     });
 

@@ -93,7 +93,7 @@ client.once('clientReady', async() => {
         timezone:"Europe/Kyiv"
     });
 
-    cron.schedule("* * * * *", async () => {
+    cron.schedule("0 9 * * *", async () => {
         await sendDailyNews();
     }, {
         timezone:"Europe/Kyiv"
